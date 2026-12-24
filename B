@@ -1,1 +1,49 @@
-cd /d D:\portal\TxnAuthApi_with_spring_boot_workspace\TXNAuthApiBoot
+7.1 List of Android Permissions
+
+S/N | Feature / Capability | Permission | Remarks | User/System
+
+1 | Camera Access | android.permission.CAMERA | Opens camera to scan UPI QR codes | User
+
+2 | Contact Book | android.permission.READ_CONTACTS | Reads contacts to select a person for payment | User
+
+3 | User Location | android.permission.ACCESS_FINE_LOCATION | Provides precise location for transaction security and fraud prevention | User
+
+4 | Saving Images (Gallery Write) | android.permission.WRITE_EXTERNAL_STORAGE | Saves transaction receipts and QR code images (Legacy Android) | User
+
+5 | Reading Images (Gallery Read) | android.permission.READ_EXTERNAL_STORAGE | Reads saved QR code images (Legacy Android) | User
+
+6 | NFC Access (Tap and Pay) | android.permission.NFC | Enables contactless payments | System
+
+7 | Push Notifications | android.permission.POST_NOTIFICATIONS | Sends transaction alerts and notifications | User
+
+8 | Device Identity / Phone State | android.permission.READ_PHONE_STATE | Reads phone and SIM-related state for device verification | User
+
+9 | SMS Tracking | android.permission.SEND_SMS | Sends SMS for mobile verification | User
+
+10 | SMS Tracking | android.permission.RECEIVE_SMS | Receives SMS for OTP verification | User
+
+11 | SMS Tracking | android.permission.READ_SMS | Reads SMS for automatic OTP detection | User
+
+12 | Network / Wi-Fi | android.permission.ACCESS_WIFI_STATE | Views Wi-Fi networking status | System
+
+13 | Wake Lock | android.permission.WAKE_LOCK | Prevents processor from sleeping | System
+
+14 | Cloud Messaging (Legacy) | com.google.android.c2dm.permission.RECEIVE | Receives legacy cloud-to-device push notifications | System
+
+15 | Internet Access | android.permission.INTERNET | Allows network connectivity | System
+
+16 | Vibration | android.permission.VIBRATE | Controls device vibration | System
+
+17 | Media & Location | android.permission.ACCESS_MEDIA_LOCATION | Reads geographic coordinates from photo/video metadata | User
+
+18 | Advertising ID | com.google.android.gms.permission.AD_ID | Allows access to Google Advertising ID | System
+
+19 | Foreground Service | android.permission.FOREGROUND_SERVICE | Allows the app to run foreground services | System
+
+20 | Run at Startup | android.permission.RECEIVE_BOOT_COMPLETED | Allows the app to receive device boot-completed broadcast | System
+
+21 | View Network Connections | android.permission.ACCESS_NETWORK_STATE | Views information about network connectivity | System
+
+22 | Hide Other Apps' Overlays | android.permission.HIDE_OVERLAY_WINDOWS | Prevents other apps' overlays from appearing over the app | System
+
+23 | Biometric / Fingerprint Hardware | android.permission.USE_BIOMETRIC | Allows biometric authentication using fingerprint or supported biometrics | System
